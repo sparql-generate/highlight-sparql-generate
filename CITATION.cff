@@ -1,0 +1,64 @@
+cff-version: 1.2.0
+message: "If you use highlight-sparql-generate, please cite it as below; the language SPARQL-Generate is described in the ESWC 2017 paper of the references."
+title: "highlight-sparql-generate"
+abstract: "Syntax highlighting for SPARQL-Generate: one lexicon, from which highlighters are generated for TextMate (Visual Studio Code, GitHub Linguist), highlight.js, Prism, CodeMirror 6 and Pygments, each tested against the SPARQL highlighter of its library."
+type: software
+license: Apache-2.0
+version: "0.2.0"
+date-released: "2026-11-26"
+doi: "10.5281/zenodo.24441879"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24441879"
+    description: "All versions (concept DOI)"
+  - type: doi
+    value: "10.5281/zenodo.24562591"
+    description: "Version 0.2.0"
+repository-code: "https://github.com/sparql-generate/highlight-sparql-generate"
+url: "https://pypi.org/project/pygments-sparql-generate/"
+authors:
+  - family-names: "Lefrançois"
+    given-names: "Maxime"
+    affiliation: "Mines Saint-Étienne"
+keywords:
+  - SPARQL
+  - SPARQL-Generate
+  - syntax highlighting
+  - Pygments
+  - CodeMirror
+  - highlight.js
+  - Prism
+references:
+  - type: software
+    title: "SPARQL-Generate"
+    doi: "10.5281/zenodo.4041198"
+    repository-code: "https://github.com/sparql-generate/sparql-generate"
+    authors:
+      - family-names: "Lefrançois"
+        given-names: "Maxime"
+      - family-names: "Zimmermann"
+        given-names: "Antoine"
+      - family-names: "Bakerally"
+        given-names: "Noorani"
+  - type: conference-paper
+    title: "A SPARQL Extension for Generating RDF from Heterogeneous Formats"
+    authors:
+      - family-names: "Lefrançois"
+        given-names: "Maxime"
+      - family-names: "Zimmermann"
+        given-names: "Antoine"
+      - family-names: "Bakerally"
+        given-names: "Noorani"
+    collection-title: "The Semantic Web. ESWC 2017"
+    collection-type: proceedings
+    conference:
+      name: "Extended Semantic Web Conference (ESWC 2017)"
+      city: "Portorož"
+      country: "SI"
+    publisher:
+      name: "Springer"
+    volume: 10249
+    start: 35
+    end: 50
+    year: 2017
+    doi: "10.1007/978-3-319-58068-5_3"
